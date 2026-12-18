@@ -2,6 +2,8 @@
 
 A construction company theme for **Astro 7**, with blog posts and projects managed in **Strapi 5**.
 
+**Live demo:** https://bilda-astro-theme.vercel.app
+
 | Folder              | What it is                                                                 |
 | :------------------ | :------------------------------------------------------------------------- |
 | [`Astro/`](Astro)   | The Astro theme (pages, components, styles). See [Astro/README.md](Astro/README.md). |
