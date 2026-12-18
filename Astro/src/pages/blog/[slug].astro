@@ -1,0 +1,23 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Blog from '../../components/sections/blog-post/Blog.astro';
+import BlogContent from '../../components/sections/blog-post/BlogContent.astro';
+import RelatedPost from '../../components/sections/blog-post/RelatedPost.astro';
+import { pageIds } from '../../config/pages';
+import { getBlogs, formatDate } from '../../lib/content';
+
+export const getStaticPaths = (async () => {
+  const blogs = await getBlogs();
+  return blogs.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}) satisfies GetStaticPaths;
+
+const { post } = Astro.props;
+const { title, metaDescription, image, thumbnail, authorName, publishDate, readTime, html } = post.data;
+---
+
+<BaseLayout pageId={pageIds.blogPost} fullTitle={title} description={metaDescription || undefined} image={image?.src} type="article">
+  <Blog title={title} background={thumbnail?.src} />
+  <BlogContent author={authorName} published={formatDate(publishDate)} readTime={readTime} html={html} />
+  <RelatedPost current={post.id} />
+</BaseLayout>

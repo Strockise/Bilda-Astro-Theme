@@ -1,0 +1,38 @@
+---
+/**
+ * Looping, muted background video (markup the interactions runtime expects for `w-background-video`).
+ * Files live in /public/videos as `<name>_mp4.mp4`, `<name>_webm.webm` and `<name>_poster.0000000.jpg`.
+ */
+interface Props {
+  name: string;
+  /** Unique element id (the play/pause control points at `<id>-video`) */
+  id: string;
+  class?: string;
+}
+
+const { name, id, class: className } = Astro.props;
+const base = `/videos/${name}`;
+const poster = `${base}_poster.0000000.jpg`;
+---
+
+<div data-poster-url={poster} data-video-urls={`${base}_mp4.mp4,${base}_webm.webm`} data-autoplay="true" data-loop="true" data-wf-ignore="true" class:list={[className, 'w-background-video w-background-video-atom']}><video id={`${id}-video`} autoplay loop style={`background-image:url("${poster}")`} muted playsinline data-wf-ignore="true" data-object-fit="cover">
+    <source src={`${base}_mp4.mp4`} data-wf-ignore="true" />
+    <source src={`${base}_webm.webm`} data-wf-ignore="true" />
+  </video><noscript>
+    <style is:inline>
+  [data-wf-bgvideo-fallback-img] {
+    display: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    [data-wf-bgvideo-fallback-img] {
+      position: absolute;
+      z-index: -100;
+      display: inline-block;
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+  }</style><img data-wf-bgvideo-fallback-img="true" src={poster} alt="" />
+  </noscript>
+  <div aria-live="polite"><button type="button" data-w-bg-video-control="true" aria-controls={`${id}-video`} class="w-backgroundvideo-backgroundvideoplaypausebutton display-none w-background-video--control"><span><img src="/images/Pause.svg" loading="lazy" alt="Pause video" /></span><span hidden><img loading="lazy" alt="Play video" src="/images/Play-24.svg" /></span></button></div>
+</div>

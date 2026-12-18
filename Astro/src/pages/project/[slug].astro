@@ -1,0 +1,21 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProjectPost from '../../components/sections/project-post/ProjectPost.astro';
+import ProjectContent from '../../components/sections/project-post/ProjectContent.astro';
+import { pageIds } from '../../config/pages';
+import { getProjects } from '../../lib/content';
+
+export const getStaticPaths = (async () => {
+  const projects = await getProjects();
+  return projects.map((project) => ({ params: { slug: project.id }, props: { project } }));
+}) satisfies GetStaticPaths;
+
+const { project } = Astro.props;
+const { title, shortDescription, image, thumbnail, location, subtitle, html } = project.data;
+---
+
+<BaseLayout pageId={pageIds.projectPost} fullTitle={title} description={shortDescription || undefined} image={image?.src}>
+  <ProjectPost title={title} description={shortDescription} background={thumbnail?.src} />
+  <ProjectContent location={location} service={subtitle} html={html} />
+</BaseLayout>

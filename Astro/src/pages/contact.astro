@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/sections/contact/Hero.astro';
+import ContactForm from '../components/sections/contact/ContactForm.astro';
+import { pageIds } from '../config/pages';
+---
+
+<BaseLayout
+  pageId={pageIds.contact}
+  title="Contact"
+  description="Contact Bilda to discuss your project, request a quote or schedule a consultation."
+>
+  <Hero />
+  <ContactForm />
+</BaseLayout>

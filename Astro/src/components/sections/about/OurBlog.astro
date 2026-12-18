@@ -1,0 +1,89 @@
+---
+import { getBlogs } from '../../../lib/content';
+
+const blogs = (await getBlogs()).slice(0, 4);
+---
+
+<section class="section-our-blog">
+  <div class="section-gap gap-small">
+    <div class="padding-global">
+      <div class="container-base">
+        <div class="our-blog-component">
+          <div class="our-blog-header">
+            <div data-w-id="231b44f3-ac43-0348-8acb-306efaefbc85" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="blog-tag">
+              <div data-wf--section-tag--variant="base" class="tag-block">
+                <div class="text-size-small">Our Blogs</div>
+              </div>
+            </div>
+            <h2 data-w-id="6eae235f-7ee3-61ce-3e51-b2cf1f9f72f7" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="heading-h2">Built Knowledge From Real Job Sites</h2>
+          </div>
+          <div class="our-blog-content">
+            <div data-w-id="f03b17e3-c4c0-8a91-e6d5-ff20cfab3ceb" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="our-blog-image-block"><img src="/images/Rectangle-40712-3-1.jpg" loading="lazy" sizes="(max-width: 1116px) 100vw, 1116px" srcset="/images/Rectangle-40712-3-1-p-500.webp 500w, /images/Rectangle-40712-3-1-p-800.webp 800w, /images/Rectangle-40712-3-1.jpg 1116w" alt="Our Blog Image" class="our-blog-image">
+              <div class="image-overlay">
+                <div class="blog-image-title-block">
+                  <h3 data-w-id="67cd4031-bcc7-4545-c303-df43cf8e6aa4" style="opacity:0" class="heading-h4 text-color-white">Why Safety Standards Matter on Every Job Site</h3>
+                </div>
+              </div>
+            </div>
+            <div data-current="Tab 2" data-easing="ease" data-duration-in="300" data-duration-out="100" class="our-blog-tabs w-tabs">
+              <div class="blog-tabs-content w-tab-content">
+                <div data-w-tab="Tab 2" class="blog-tab-pane w-tab-pane w--tab-active">
+                  <div class="collection-list-wrapper-2 w-dyn-list">
+                    <div role="list" class="collection-list w-dyn-items">
+                      {blogs.map((b) => (
+                      <div role="listitem" class="w-dyn-item">
+                        <a aria-label="Blog Heading Wrap" data-w-id="cd6102f3-dcc2-18a4-79eb-e0bb744f9a36" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);background-color:rgb(238,239,227)" href={`/blog/${b.id}`} class="blog-heading-wrap w-inline-block">
+                          <div class="blog-heading-block">
+                            <h3 style="color:rgb(82,53,0)" class="heading-h4 about">{b.data.title}</h3>
+                          </div>
+                          <div style="background-color:rgb(238,239,227)" class="blog-icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewbox="0 0 19 18" fill="none" class="blog-tab-icon">
+                              <path d="M8.46094 0.412598C8.46094 0.412598 10.4976 3.50691 12.1626 5.17187C13.8275 6.83682 16.9219 8.87352 16.9219 8.87352M16.9219 8.87352H1.65135e-05M16.9219 8.87352C16.9219 8.87352 13.8275 10.9102 12.1626 12.5752C10.4976 14.2401 8.46094 17.3344 8.46094 17.3344" stroke="currentColor" stroke-width="1.5"></path>
+                            </svg></div>
+                        </a>
+                      </div>
+                      ))}
+                    </div>
+                    {blogs.length === 0 && (
+                      <div class="w-dyn-empty">
+                      <div>No items found.</div>
+                    </div>
+                      )}
+                  </div>
+                </div>
+              </div>
+              <div class="tabs-menu w-tab-menu">
+                <a data-w-tab="Tab 2" class="blog-tab-link w-inline-block w-tab-link">
+                  <div class="blog-heading-wrap">
+                    <div class="blog-heading-block">
+                      <h3 class="heading-h4">Heading</h3>
+                    </div>
+                    <div class="blog-icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewbox="0 0 19 18" fill="none" class="blog-tab-icon">
+                        <path d="M8.46094 0.412598C8.46094 0.412598 10.4976 3.50691 12.1626 5.17187C13.8275 6.83682 16.9219 8.87352 16.9219 8.87352M16.9219 8.87352H1.65135e-05M16.9219 8.87352C16.9219 8.87352 13.8275 10.9102 12.1626 12.5752C10.4976 14.2401 8.46094 17.3344 8.46094 17.3344" stroke="currentColor" stroke-width="1.5"></path>
+                      </svg></div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="our-blog-button">
+            <a data-wf--primary-button--variant="brand" data-w-id="dfe497e6-31ff-8059-e533-c2884ee373ab" href="/blog" class="primary-button w-inline-block">
+              <div class="button-left w-variant-e6a85507-c63e-7126-ce50-30fc96ffd216">
+                <div class="button-text-block">
+                  <div class="button-text first">Get a Free Quote</div>
+                  <div class="button-text two">Get a Free Quote</div>
+                </div>
+              </div>
+              <div class="button-right w-variant-e6a85507-c63e-7126-ce50-30fc96ffd216">
+                <div class="button-arrow-wrapper w-variant-e6a85507-c63e-7126-ce50-30fc96ffd216"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewbox="0 0 18 17" fill="none" class="button-arrow one">
+                    <path d="M8.00073 0.412415C8.00073 0.412415 9.92667 3.33845 11.5011 4.91285C13.0755 6.48726 16.0015 8.41319 16.0015 8.41319M16.0015 8.41319H-4.75267e-05M16.0015 8.41319C16.0015 8.41319 13.0755 10.3391 11.5011 11.9135C9.92667 13.4879 8.00073 16.414 8.00073 16.414" stroke="currentColor" stroke-width="1.5"></path>
+                  </svg><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewbox="0 0 18 17" fill="none" class="button-arrow two">
+                    <path d="M8.00073 0.412415C8.00073 0.412415 9.92667 3.33845 11.5011 4.91285C13.0755 6.48726 16.0015 8.41319 16.0015 8.41319M16.0015 8.41319H-4.75267e-05M16.0015 8.41319C16.0015 8.41319 13.0755 10.3391 11.5011 11.9135C9.92667 13.4879 8.00073 16.414 8.00073 16.414" stroke="currentColor" stroke-width="1.5"></path>
+                  </svg></div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

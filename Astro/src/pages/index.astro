@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/sections/home/Hero.astro';
+import Assurance from '../components/sections/home/Assurance.astro';
+import Audience from '../components/sections/home/Audience.astro';
+import Services from '../components/sections/home/Services.astro';
+import Strength from '../components/sections/home/Strength.astro';
+import Process from '../components/sections/home/Process.astro';
+import Project from '../components/sections/home/Project.astro';
+import Testimonial from '../components/sections/home/Testimonial.astro';
+import Faq from '../components/sections/home/Faq.astro';
+import { pageIds } from '../config/pages';
+---
+
+<BaseLayout
+  pageId={pageIds.home}
+  description="Bilda is a construction company theme for builders, architects and engineering firms: services, projects, testimonials and a free quote request."
+>
+  <Hero />
+  <Assurance />
+  <Audience />
+  <Services />
+  <Strength />
+  <Process />
+  <Project />
+  <Testimonial />
+  <Faq />
+</BaseLayout>

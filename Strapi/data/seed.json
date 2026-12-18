@@ -1,0 +1,3010 @@
+{
+  "blogs": [
+    {
+      "title": "Before You Build a Home, Decide These 5 Things First",
+      "slug": "before-you-build-a-home-decide-these-5-things-first",
+      "readTime": "5 min read",
+      "authorName": "David Backham",
+      "publishDate": "2026-02-02",
+      "metaDescription": "Builda is a premium Astro theme designed for construction companies, architects and engineering firms. Featuring a modern industrial aesthetic, seamless animations and a fully customizable CMS, Builda helps you showcase your building projects with professional precision.",
+      "image": "blog-before-you-build-a-home-decide-these-5-things-first.jpg",
+      "thumbnail": "blog-header.jpg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Building a home is one of the biggest investments you’ll ever make — financially and emotionally. Yet many homeowners rush into construction without making a few critical decisions upfront. These early choices directly affect your budget, timeline, comfort, and long-term satisfaction."
+            },
+            {
+              "type": "text",
+              "text": "\n"
+            },
+            {
+              "type": "text",
+              "text": "Before the foundation is poured or materials are ordered, take time to clearly define these five essential decisions. Doing so will save you stress, money, and costly changes later."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Your Purpose: How Will You Actually Use the Home?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before thinking about design or materials, ask yourself a simple but powerful question: How will this home serve your daily life?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consider:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "How many people will live in the home now — and in the future?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Do you need flexible spaces (home office, guest room, storage)?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Will accessibility or aging-in-place matter later?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A home designed only for today often becomes uncomfortable tomorrow. Planning around real usage ensures your home grows with you."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "file": "content-1.jpg",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Budget Range, Not Just a Number"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many homeowners set a budget but forget to define a realistic range."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Instead of saying, “My budget is $X,” define:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Ideal budget"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Maximum comfortable limit"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Emergency buffer (10–15%)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Instead of saying, “My budget is $X,” define:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Design and Permits"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Materials & Labor"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Utility Connections"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Finishing & Fixtures "
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Unexpected Issue"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A clear budget range allows your construction team to make smarter material and design recommendations without constant revisions."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Location & Site Conditions"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Two homes with the same design can have very different construction challenges depending on the site."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Evaluate:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Local building regulations"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Drainage and flood risk"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Access for construction equipment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Soil quality and slope"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "  Site conditions affect foundation type, structural costs, and construction timelines. Understanding this early prevents surprises during groundwork."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Final Thoughts"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A successful home build starts long before construction begins. By clearly deciding these five things early, you give your project a strong foundation — literally and strategically."
+            },
+            {
+              "type": "text",
+              "text": "\n"
+            },
+            {
+              "type": "text",
+              "text": "At Builda, we help homeowners plan smarter, build safer, and create homes designed for real life — not just blueprints."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Construction Projects Go Over Budget, and How to Prevent It",
+      "slug": "why-construction-projects-go-over-budget-and-how-to-prevent-it",
+      "readTime": "6 min read",
+      "authorName": "Arthur Gile",
+      "publishDate": "2026-03-02",
+      "metaDescription": "Builda is a premium Astro theme designed for construction companies, architects and engineering firms. Featuring a modern industrial aesthetic, seamless animations and a fully customizable CMS, Builda helps you showcase your building projects with professional precision.",
+      "image": "blog-why-construction-projects-go-over-budget-and-how-to-prevent-it.jpg",
+      "thumbnail": "blog-header.jpg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Building a home is one of the biggest investments you’ll ever make — financially and emotionally. Yet many homeowners rush into construction without making a few critical decisions upfront. These early choices directly affect your budget, timeline, comfort, and long-term satisfaction."
+            },
+            {
+              "type": "text",
+              "text": "\n"
+            },
+            {
+              "type": "text",
+              "text": "Before the foundation is poured or materials are ordered, take time to clearly define these five essential decisions. Doing so will save you stress, money, and costly changes later."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Your Purpose: How Will You Actually Use the Home?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before thinking about design or materials, ask yourself a simple but powerful question: How will this home serve your daily life?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consider:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "How many people will live in the home now — and in the future?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Do you need flexible spaces (home office, guest room, storage)?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Will accessibility or aging-in-place matter later?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A home designed only for today often becomes uncomfortable tomorrow. Planning around real usage ensures your home grows with you."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "file": "content-2.jpg",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Budget Range, Not Just a Number"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many homeowners set a budget but forget to define a realistic range."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Instead of saying, “My budget is $X,” define:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Ideal budget"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Maximum comfortable limit"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Emergency buffer (10–15%)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Instead of saying, “My budget is $X,” define:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Design and Permits"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Materials & Labor"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Utility Connections"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Finishing & Fixtures "
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Unexpected Issue"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A clear budget range allows your construction team to make smarter material and design recommendations without constant revisions."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Location & Site Conditions"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Two homes with the same design can have very different construction challenges depending on the site."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Evaluate:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Local building regulations"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Drainage and flood risk"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Access for construction equipment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Soil quality and slope"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "  Site conditions affect foundation type, structural costs, and construction timelines. Understanding this early prevents surprises during groundwork."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Final Thoughts"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A successful home build starts long before construction begins. By clearly deciding these five things early, you give your project a strong foundation — literally and strategically."
+            },
+            {
+              "type": "text",
+              "text": "\n"
+            },
+            {
+              "type": "text",
+              "text": "At Builda, we help homeowners plan smarter, build safer, and create homes designed for real life — not just blueprints."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Renovation vs Rebuild: Which Option Makes More Sense?",
+      "slug": "renovation-vs-rebuild-which-option-makes-more-sense",
+      "readTime": "7 min read",
+      "authorName": "8 min read",
+      "publishDate": "2026-01-01",
+      "metaDescription": "Builda is a premium Astro theme designed for construction companies, architects and engineering firms. Featuring a modern industrial aesthetic, seamless animations and a fully customizable CMS, Builda helps you showcase your building projects with professional precision.",
+      "image": "blog-renovation-vs-rebuild-which-option-makes-more-sense.jpg",
+      "thumbnail": "blog-header.jpg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Building a home is one of the biggest investments you’ll ever make — financially and emotionally. Yet many homeowners rush into construction without making a few critical decisions upfront. These early choices directly affect your budget, timeline, comfort, and long-term satisfaction."
+            },
+            {
+              "type": "text",
+              "text": "\n"
+            },
+            {
+              "type": "text",
+              "text": "Before the foundation is poured or materials are ordered, take time to clearly define these five essential decisions. Doing so will save you stress, money, and costly changes later."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Your Purpose: How Will You Actually Use the Home?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before thinking about design or materials, ask yourself a simple but powerful question: How will this home serve your daily life?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consider:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "How many people will live in the home now — and in the future?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Do you need flexible spaces (home office, guest room, storage)?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Will accessibility or aging-in-place matter later?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A home designed only for today often becomes uncomfortable tomorrow. Planning around real usage ensures your home grows with you."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "file": "content-2.jpg",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Budget Range, Not Just a Number"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many homeowners set a budget but forget to define a realistic range."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Instead of saying, “My budget is $X,” define:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Ideal budget"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Maximum comfortable limit"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Emergency buffer (10–15%)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Instead of saying, “My budget is $X,” define:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Design and Permits"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Materials & Labor"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Utility Connections"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Finishing & Fixtures "
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Unexpected Issue"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A clear budget range allows your construction team to make smarter material and design recommendations without constant revisions."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Location & Site Conditions"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Two homes with the same design can have very different construction challenges depending on the site."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Evaluate:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Local building regulations"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Drainage and flood risk"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Access for construction equipment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Soil quality and slope"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "  Site conditions affect foundation type, structural costs, and construction timelines. Understanding this early prevents surprises during groundwork."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Final Thoughts"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A successful home build starts long before construction begins. By clearly deciding these five things early, you give your project a strong foundation — literally and strategically."
+            },
+            {
+              "type": "text",
+              "text": "\n"
+            },
+            {
+              "type": "text",
+              "text": "At Builda, we help homeowners plan smarter, build safer, and create homes designed for real life — not just blueprints."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Choosing Materials That Last Longer Than the Trend",
+      "slug": "choosing-materials-that-last-longer-than-the-trend",
+      "readTime": "7 min read",
+      "authorName": "James Samson",
+      "publishDate": "2026-02-12",
+      "metaDescription": "Builda is a premium Astro theme designed for construction companies, architects and engineering firms. Featuring a modern industrial aesthetic, seamless animations and a fully customizable CMS, Builda helps you showcase your building projects with professional precision.",
+      "image": "blog-choosing-materials-that-last-longer-than-the-trend.jpg",
+      "thumbnail": "blog-header.jpg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Building a home is one of the biggest investments you’ll ever make — financially and emotionally. Yet many homeowners rush into construction without making a few critical decisions upfront. These early choices directly affect your budget, timeline, comfort, and long-term satisfaction."
+            },
+            {
+              "type": "text",
+              "text": "\n"
+            },
+            {
+              "type": "text",
+              "text": "Before the foundation is poured or materials are ordered, take time to clearly define these five essential decisions. Doing so will save you stress, money, and costly changes later."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Your Purpose: How Will You Actually Use the Home?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before thinking about design or materials, ask yourself a simple but powerful question: How will this home serve your daily life?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consider:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "How many people will live in the home now — and in the future?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Do you need flexible spaces (home office, guest room, storage)?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Will accessibility or aging-in-place matter later?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A home designed only for today often becomes uncomfortable tomorrow. Planning around real usage ensures your home grows with you."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "file": "content-3.jpeg",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Budget Range, Not Just a Number"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many homeowners set a budget but forget to define a realistic range."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Instead of saying, “My budget is $X,” define:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Ideal budget"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Maximum comfortable limit"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Emergency buffer (10–15%)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Instead of saying, “My budget is $X,” define:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Design and Permits"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Materials & Labor"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Utility Connections"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Finishing & Fixtures "
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Unexpected Issue"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A clear budget range allows your construction team to make smarter material and design recommendations without constant revisions."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Location & Site Conditions"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Two homes with the same design can have very different construction challenges depending on the site."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Evaluate:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Local building regulations"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Drainage and flood risk"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Access for construction equipment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Soil quality and slope"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "  Site conditions affect foundation type, structural costs, and construction timelines. Understanding this early prevents surprises during groundwork."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Final Thoughts"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A successful home build starts long before construction begins. By clearly deciding these five things early, you give your project a strong foundation — literally and strategically."
+            },
+            {
+              "type": "text",
+              "text": "\n"
+            },
+            {
+              "type": "text",
+              "text": "At Builda, we help homeowners plan smarter, build safer, and create homes designed for real life — not just blueprints."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Safety Standards Are Non-Negotiable on Every Site",
+      "slug": "why-safety-standards-are-non-negotiable-on-every-site",
+      "readTime": "6 min read",
+      "authorName": "James Samson",
+      "publishDate": "2026-02-20",
+      "metaDescription": "Builda is a premium Astro theme designed for construction companies, architects and engineering firms. Featuring a modern industrial aesthetic, seamless animations and a fully customizable CMS, Builda helps you showcase your building projects with professional precision.",
+      "image": "blog-why-safety-standards-are-non-negotiable-on-every-site.jpg",
+      "thumbnail": "blog-header.jpg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Building a home is one of the biggest investments you’ll ever make — financially and emotionally. Yet many homeowners rush into construction without making a few critical decisions upfront. These early choices directly affect your budget, timeline, comfort, and long-term satisfaction."
+            },
+            {
+              "type": "text",
+              "text": "\n"
+            },
+            {
+              "type": "text",
+              "text": "Before the foundation is poured or materials are ordered, take time to clearly define these five essential decisions. Doing so will save you stress, money, and costly changes later."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Your Purpose: How Will You Actually Use the Home?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before thinking about design or materials, ask yourself a simple but powerful question: How will this home serve your daily life?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consider:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "How many people will live in the home now — and in the future?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Do you need flexible spaces (home office, guest room, storage)?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Will accessibility or aging-in-place matter later?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A home designed only for today often becomes uncomfortable tomorrow. Planning around real usage ensures your home grows with you."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "file": "content-3.jpeg",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Budget Range, Not Just a Number"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many homeowners set a budget but forget to define a realistic range."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Instead of saying, “My budget is $X,” define:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Ideal budget"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Maximum comfortable limit"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Emergency buffer (10–15%)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Instead of saying, “My budget is $X,” define:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Design and Permits"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Materials & Labor"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Utility Connections"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Finishing & Fixtures "
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Unexpected Issue"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A clear budget range allows your construction team to make smarter material and design recommendations without constant revisions."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Location & Site Conditions"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Two homes with the same design can have very different construction challenges depending on the site."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Evaluate:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Local building regulations"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Drainage and flood risk"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Access for construction equipment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Soil quality and slope"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "  Site conditions affect foundation type, structural costs, and construction timelines. Understanding this early prevents surprises during groundwork."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Final Thoughts"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A successful home build starts long before construction begins. By clearly deciding these five things early, you give your project a strong foundation — literally and strategically."
+            },
+            {
+              "type": "text",
+              "text": "\n"
+            },
+            {
+              "type": "text",
+              "text": "At Builda, we help homeowners plan smarter, build safer, and create homes designed for real life — not just blueprints."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Understanding Construction Timelines: What’s Realistic?",
+      "slug": "understanding-construction-timelines-whats-realistic",
+      "readTime": "5 min read",
+      "authorName": "Aurthor Gile",
+      "publishDate": "2026-03-09",
+      "metaDescription": "Builda is a premium Astro theme designed for construction companies, architects and engineering firms. Featuring a modern industrial aesthetic, seamless animations and a fully customizable CMS, Builda helps you showcase your building projects with professional precision.",
+      "image": "blog-renovation-vs-rebuild-which-option-makes-more-sense.jpg",
+      "thumbnail": "blog-header.jpg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Introduction"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Building a home is one of the biggest investments you’ll ever make — financially and emotionally. Yet many homeowners rush into construction without making a few critical decisions upfront. These early choices directly affect your budget, timeline, comfort, and long-term satisfaction."
+            },
+            {
+              "type": "text",
+              "text": "\n"
+            },
+            {
+              "type": "text",
+              "text": "Before the foundation is poured or materials are ordered, take time to clearly define these five essential decisions. Doing so will save you stress, money, and costly changes later."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Your Purpose: How Will You Actually Use the Home?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before thinking about design or materials, ask yourself a simple but powerful question: How will this home serve your daily life?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consider:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "How many people will live in the home now — and in the future?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Do you need flexible spaces (home office, guest room, storage)?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Will accessibility or aging-in-place matter later?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A home designed only for today often becomes uncomfortable tomorrow. Planning around real usage ensures your home grows with you."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "file": "content-3.jpeg",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Budget Range, Not Just a Number"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many homeowners set a budget but forget to define a realistic range."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Instead of saying, “My budget is $X,” define:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Ideal budget"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Maximum comfortable limit"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Emergency buffer (10–15%)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Instead of saying, “My budget is $X,” define:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Design and Permits"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Materials & Labor"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Utility Connections"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Finishing & Fixtures "
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Unexpected Issue"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A clear budget range allows your construction team to make smarter material and design recommendations without constant revisions."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Location & Site Conditions"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Two homes with the same design can have very different construction challenges depending on the site."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Evaluate:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Local building regulations"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Drainage and flood risk"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Access for construction equipment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Soil quality and slope"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Why it matters:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "  Site conditions affect foundation type, structural costs, and construction timelines. Understanding this early prevents surprises during groundwork."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Final Thoughts"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A successful home build starts long before construction begins. By clearly deciding these five things early, you give your project a strong foundation — literally and strategically."
+            },
+            {
+              "type": "text",
+              "text": "\n"
+            },
+            {
+              "type": "text",
+              "text": "At Builda, we help homeowners plan smarter, build safer, and create homes designed for real life — not just blueprints."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Modern Family Residence",
+      "slug": "modern-family-residence",
+      "subtitle": "Residential Construction",
+      "shortDescription": "A custom-built family home designed with durable materials, efficient layouts, and long-term comfort in mind.",
+      "location": "Buffalo, NY",
+      "image": "project-modern-family-residence.jpg",
+      "thumbnail": "project-header.jpg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Project Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "This residential project involved the complete construction of a modern single-family home, from foundation to final finishes. Builda worked closely with the client to ensure the home reflected modern aesthetics while remaining highly functional for daily family life."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Design & Planning"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The layout was planned to maximize natural light and airflow while maintaining privacy within key living areas. Open communal spaces were combined with well-defined private rooms, creating a home that feels both spacious and personal."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "file": "content-4.jpg",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Construction Process"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The project followed a structured build process with clear milestones and on-site supervision. Safety standards were strictly maintained throughout, and regular quality checks ensured consistency across every phase of construction."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Final Outcome"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The completed residence delivers a modern yet warm living environment, built to withstand daily use and changing family needs. The client received a fully finished home that reflects thoughtful design, strong construction, and reliable craftsmanship."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Commercial Office Complex",
+      "slug": "commercial-office-complex",
+      "subtitle": "Commercial",
+      "shortDescription": "A multi-floor office space delivered with structured planning, safety compliance, and on-time execution.",
+      "location": "Syracuse, NY",
+      "image": "project-commercial-office-complex.jpg",
+      "thumbnail": "project-header.jpg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Project Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "This residential project involved the complete construction of a modern single-family home, from foundation to final finishes. Builda worked closely with the client to ensure the home reflected modern aesthetics while remaining highly functional for daily family life."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Design & Planning"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The layout was planned to maximize natural light and airflow while maintaining privacy within key living areas. Open communal spaces were combined with well-defined private rooms, creating a home that feels both spacious and personal."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "file": "content-4.jpg",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Construction Process"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The project followed a structured build process with clear milestones and on-site supervision. Safety standards were strictly maintained throughout, and regular quality checks ensured consistency across every phase of construction."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Final Outcome"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The completed residence delivers a modern yet warm living environment, built to withstand daily use and changing family needs. The client received a fully finished home that reflects thoughtful design, strong construction, and reliable craftsmanship."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Residential Villa Renovation",
+      "slug": "residential-villa-renovation",
+      "subtitle": "Renovation",
+      "shortDescription": "Structural upgrades and interior remodeling that modernized an aging villa while preserving its character.",
+      "location": "Yonkers, NY",
+      "image": "project-residential-villa-renovation.jpg",
+      "thumbnail": "project-header.jpg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Project Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "This residential project involved the complete construction of a modern single-family home, from foundation to final finishes. Builda worked closely with the client to ensure the home reflected modern aesthetics while remaining highly functional for daily family life."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Design & Planning"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The layout was planned to maximize natural light and airflow while maintaining privacy within key living areas. Open communal spaces were combined with well-defined private rooms, creating a home that feels both spacious and personal."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "file": "content-5.jpeg",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Construction Process"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The project followed a structured build process with clear milestones and on-site supervision. Safety standards were strictly maintained throughout, and regular quality checks ensured consistency across every phase of construction."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Final Outcome"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The completed residence delivers a modern yet warm living environment, built to withstand daily use and changing family needs. The client received a fully finished home that reflects thoughtful design, strong construction, and reliable craftsmanship."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Retail Showroom Build",
+      "slug": "retail-showroom-build",
+      "subtitle": "Commercial Construction",
+      "shortDescription": "A high-visibility retail showroom built to support customer flow, lighting efficiency, and brand presence.",
+      "location": "Albany,NY",
+      "image": "project-retail-showroom-build.jpg",
+      "thumbnail": "project-header.jpg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Project Overview"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "This residential project involved the complete construction of a modern single-family home, from foundation to final finishes. Builda worked closely with the client to ensure the home reflected modern aesthetics while remaining highly functional for daily family life."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Design & Planning"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The layout was planned to maximize natural light and airflow while maintaining privacy within key living areas. Open communal spaces were combined with well-defined private rooms, creating a home that feels both spacious and personal."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "file": "content-5.jpeg",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Construction Process"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The project followed a structured build process with clear milestones and on-site supervision. Safety standards were strictly maintained throughout, and regular quality checks ensured consistency across every phase of construction."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "Final Outcome"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The completed residence delivers a modern yet warm living environment, built to withstand daily use and changing family needs. The client received a fully finished home that reflects thoughtful design, strong construction, and reliable craftsmanship."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

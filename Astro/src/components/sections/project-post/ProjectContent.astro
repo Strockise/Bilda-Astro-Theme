@@ -1,0 +1,53 @@
+---
+interface Props {
+  location: string;
+  service: string;
+  /** Rendered rich text */
+  html: string;
+}
+
+const { location, service, html } = Astro.props;
+---
+
+<section class="section-project-content">
+  <div class="section-gap gap-100">
+    <div class="padding-global">
+      <div class="padding-global">
+        <div class="container-base">
+          <div class="project-content-wrapper">
+            <div class="project-content-left">
+              <div class="is-sticky">
+                <div data-w-id="999a554b-74c2-77e7-b08b-437b9d677a18" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(-3rem, null, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(-3rem, null, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(-3rem, null, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(-3rem, null, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="project-content-details-item">
+                  <div class="project-content-bg"></div>
+                  <div class="project-content-address-wrapper">
+                    <div class="text-size-regular opacity-70">Location:</div>
+                    <div class="text-size-large">{location}</div>
+                  </div>
+                </div>
+                <div data-w-id="bb49618c-ad4f-f473-d3e6-3515dc5205bb" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(-3rem, null, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(-3rem, null, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(-3rem, null, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(-3rem, null, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="project-content-details-item">
+                  <div class="project-content-bg"></div>
+                  <div class="project-content-address-wrapper">
+                    <div class="text-size-regular opacity-70">Service</div>
+                    <div class="text-size-large">{service}</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-content-right">
+              <div data-w-id="6c69ce81-86e2-7277-dba6-ff855680e01b" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="project-post w-richtext" set:html={html} />
+              <div data-w-id="fc175853-5013-9799-6924-f23b718d80aa" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="project-review-block">
+                <div class="review-text-block">
+                  <div data-w-id="0f43503e-19f1-ed06-8874-527b0e182aa9" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="text-size-large">“From planning to delivery, Builda kept communication transparent and the work quality consistent. We never had to chase updates, they stayed ahead.”</div>
+                </div>
+                <div data-w-id="e763b083-7f56-1b39-926a-dd89920886e8" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="review-author">
+                  <div class="text-size-large">Robert Fox</div>
+                  <div class="text-size-regular">Commercial Property Manager</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,49 @@
+---
+import { getBlogs } from '../../../lib/content';
+
+const blogs = await getBlogs();
+---
+
+<section class="section-hero">
+  <div class="section-gap hero-gap">
+    <div class="padding-global">
+      <div class="container-base">
+        <div class="hero-wrapper">
+          <div class="section-header">
+            <div class="section-tag">
+              <div data-wf--section-tag--variant="base" class="tag-block">
+                <div class="text-size-small">All Blogs</div>
+              </div>
+            </div>
+            <h1 class="heading-h1">Insights From the Construction Ground</h1>
+            <div class="blog-text-block">
+              <p class="text-size-regular">Explore practical construction advice, project breakdowns, material insights, and expert guidance, written from real-world building experience, not theory.</p>
+            </div>
+          </div>
+          <div class="blog-content">
+            <div class="blog-collection-list-wrapper w-dyn-list">
+              <div role="list" class="blog-collection-list w-dyn-items">
+                {blogs.map((b) => (
+                <div role="listitem" class="blog-collection-item w-dyn-item">
+                  <a aria-label="Blog Card" data-w-id="b354c183-b3f8-411e-8d76-1d09e14081db" href={`/blog/${b.id}`} class="blog-card w-inline-block">
+                    <div class="blog-post-image-wrapper"><img src={b.data.image?.src} srcset={b.data.image?.srcset} sizes="100vw" loading="lazy" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" data-w-id="ce5f310f-82e4-2176-3114-87afa107c0af" alt="Blog Post Image" class="blog-post-image"></div>
+                    <div class="blog-card-content">
+                      <div class="text-size-regular">{b.data.readTime}</div>
+                      <h2 class="blog-post-title">{b.data.title}</h2>
+                    </div>
+                  </a>
+                </div>
+                ))}
+              </div>
+              {blogs.length === 0 && (
+                <div class="w-dyn-empty">
+                <div>No items found.</div>
+              </div>
+                )}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

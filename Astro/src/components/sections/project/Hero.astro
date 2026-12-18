@@ -1,0 +1,65 @@
+---
+import { getProjects } from '../../../lib/content';
+
+const projects = await getProjects();
+---
+
+<section class="section-hero">
+  <div class="section-gap hero-gap">
+    <div class="padding-global">
+      <div class="container-base">
+        <div class="project-hero-wrapper">
+          <div class="project-hero-header">
+            <h1 data-w-id="8af9bc13-6387-af34-3473-f498ea30699d" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="heading-h1">Our Projects</h1>
+            <div class="service-hero-text-block">
+              <p data-w-id="6194fdda-b92c-2695-281e-0d2e8d2821d9" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="text-size-regular">Explore Builda’s residential, commercial, and renovation projects, completed and ongoing, built with precision, safety, and lasting performance.</p>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-collection-list-wrapper w-dyn-list">
+              <div role="list" class="project-collection-list w-dyn-items">
+                {projects.map((p) => (
+                <div role="listitem" class="project-collection-item w-dyn-item">
+                  <div data-w-id="885fa53b-86d8-3fee-31e3-24a65ae56fa2" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="project-card">
+                    <div class="project-card-image-block">
+                      <a aria-label="Project Image Wrapper" data-w-id="16eebbff-3563-20aa-559d-a5771c7e8b18" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" href={`/project/${p.id}`} class="project-image-wrapper w-inline-block"><img src={p.data.image?.src} srcset={p.data.image?.srcset} sizes="100vw" loading="lazy" alt="Project Image" class="project-image"></a>
+                    </div>
+                    <div class="project-card-content">
+                      <a aria-label="Project Card Content Top" href={`/project/${p.id}`} class="project-card-content-top w-inline-block">
+                        <div class="text-size-regular">{p.data.subtitle}</div>
+                        <h2 class="project-title">{p.data.title}</h2>
+                      </a>
+                      <div class="project-card-button">
+                        <a data-w-id="0e92a31a-404e-1184-c5c5-141cff1cbeb6" href={`/project/${p.id}`} class="primary-button transparent w-inline-block">
+                          <div class="button-left transparent-2">
+                            <div class="button-text-block transparent-3">
+                              <div class="button-text first transparent-4">Get a Free Quote</div>
+                              <div class="button-text two transparent-5">Get a Free Quote</div>
+                            </div>
+                          </div>
+                          <div class="button-right transparent-6">
+                            <div class="button-arrow-wrapper transparent-7"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewbox="0 0 18 17" fill="none" class="button-arrow one transparent-8">
+                                <path d="M8.00073 0.412415C8.00073 0.412415 9.92667 3.33845 11.5011 4.91285C13.0755 6.48726 16.0015 8.41319 16.0015 8.41319M16.0015 8.41319H-4.75267e-05M16.0015 8.41319C16.0015 8.41319 13.0755 10.3391 11.5011 11.9135C9.92667 13.4879 8.00073 16.414 8.00073 16.414" stroke="currentColor" stroke-width="1.5"></path>
+                              </svg><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewbox="0 0 18 17" fill="none" class="button-arrow two transparent-9">
+                                <path d="M8.00073 0.412415C8.00073 0.412415 9.92667 3.33845 11.5011 4.91285C13.0755 6.48726 16.0015 8.41319 16.0015 8.41319M16.0015 8.41319H-4.75267e-05M16.0015 8.41319C16.0015 8.41319 13.0755 10.3391 11.5011 11.9135C9.92667 13.4879 8.00073 16.414 8.00073 16.414" stroke="currentColor" stroke-width="1.5"></path>
+                              </svg></div>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                ))}
+              </div>
+              {projects.length === 0 && (
+                <div class="w-dyn-empty">
+                <div>No items found.</div>
+              </div>
+                )}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

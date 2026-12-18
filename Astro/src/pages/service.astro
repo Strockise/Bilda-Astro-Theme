@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/sections/service/Hero.astro';
+import Services from '../components/sections/service/Services.astro';
+import { pageIds } from '../config/pages';
+---
+
+<BaseLayout
+  pageId={pageIds.service}
+  title="Service"
+  description="Construction services by Bilda, from planning and new builds to renovation, project management and maintenance."
+>
+  <Hero />
+  <Services />
+</BaseLayout>

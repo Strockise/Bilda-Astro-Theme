@@ -1,0 +1,68 @@
+---
+import { getProjects } from '../../../lib/content';
+
+const projects = (await getProjects()).slice(0, 4);
+---
+
+<section class="section-project-v2">
+  <div class="section-gap gap-small">
+    <div class="padding-global">
+      <div class="container-base">
+        <div class="project-wrapper-v2">
+          <div class="project-header-v2">
+            <div class="project-header-top-v2">
+              <div data-wf--section-tag--variant="base" class="tag-block">
+                <div class="text-size-small">Projects</div>
+              </div>
+              <h2>Projects That Prove Our Craft</h2>
+            </div>
+            <div class="project-button">
+              <a data-wf--primary-button--variant="brand" data-w-id="dfe497e6-31ff-8059-e533-c2884ee373ab" href="/contact" class="primary-button w-inline-block">
+                <div class="button-left w-variant-e6a85507-c63e-7126-ce50-30fc96ffd216">
+                  <div class="button-text-block">
+                    <div class="button-text first">Get a Free Quote</div>
+                    <div class="button-text two">Get a Free Quote</div>
+                  </div>
+                </div>
+                <div class="button-right w-variant-e6a85507-c63e-7126-ce50-30fc96ffd216">
+                  <div class="button-arrow-wrapper w-variant-e6a85507-c63e-7126-ce50-30fc96ffd216"><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewbox="0 0 18 17" fill="none" class="button-arrow one">
+                      <path d="M8.00073 0.412415C8.00073 0.412415 9.92667 3.33845 11.5011 4.91285C13.0755 6.48726 16.0015 8.41319 16.0015 8.41319M16.0015 8.41319H-4.75267e-05M16.0015 8.41319C16.0015 8.41319 13.0755 10.3391 11.5011 11.9135C9.92667 13.4879 8.00073 16.414 8.00073 16.414" stroke="currentColor" stroke-width="1.5"></path>
+                    </svg><svg xmlns="http://www.w3.org/2000/svg" width="100%" viewbox="0 0 18 17" fill="none" class="button-arrow two">
+                      <path d="M8.00073 0.412415C8.00073 0.412415 9.92667 3.33845 11.5011 4.91285C13.0755 6.48726 16.0015 8.41319 16.0015 8.41319M16.0015 8.41319H-4.75267e-05M16.0015 8.41319C16.0015 8.41319 13.0755 10.3391 11.5011 11.9135C9.92667 13.4879 8.00073 16.414 8.00073 16.414" stroke="currentColor" stroke-width="1.5"></path>
+                    </svg></div>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="project-content-v2">
+            <div class="project-collection-list-wrapper-v2 w-dyn-list">
+              <div role="list" class="project-collection-list-v2 w-dyn-items">
+                {projects.map((p) => (
+                <div role="listitem" class="project-collection-item-v2 w-dyn-item">
+                  <a aria-label="Project Item V2" data-w-id="503f540d-388e-4926-6284-f80f66a25249" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" href={`/project/${p.id}`} class="project-item-v2 bottom-border w-inline-block">
+                    <div class="project-item-left">
+                      <div class="text-size-regular opacity-70">{p.data.subtitle}</div>
+                      <h3 class="blog-post-title">{p.data.title}</h3>
+                    </div>
+                    <div class="project-item-right">
+                      <div style="width:0px;opacity:0" class="project-image-block-v2"><img src={p.data.image?.src} srcset={p.data.image?.srcset} sizes="100vw" loading="lazy" alt="Project Image V2" class="project-image-v2"></div>
+                      <div style="background-color:rgb(252,255,247)" class="project-link"><svg style="color:rgb(82,53,0)" xmlns="http://www.w3.org/2000/svg" width="100%" viewbox="0 0 24 23" fill="none" class="project-link-arrow">
+                          <path d="M10.9993 0.412598C10.9993 0.412598 13.647 4.43525 15.8115 6.59971C17.9759 8.76418 21.9986 11.4119 21.9986 11.4119M21.9986 11.4119H-4.74963e-05M21.9986 11.4119C21.9986 11.4119 17.9759 14.0596 15.8115 16.2241C13.647 18.3886 10.9993 22.4112 10.9993 22.4112" stroke="currentColor" stroke-width="1.5"></path>
+                        </svg></div>
+                    </div>
+                  </a>
+                </div>
+                ))}
+              </div>
+              {projects.length === 0 && (
+                <div class="w-dyn-empty">
+                <div>No items found.</div>
+              </div>
+                )}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

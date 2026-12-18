@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HeroV2 from '../components/sections/home-v2/HeroV2.astro';
+import Marquee from '../components/sections/home-v2/Marquee.astro';
+import Commitment from '../components/sections/home-v2/Commitment.astro';
+import ServicesV2 from '../components/sections/home-v2/ServicesV2.astro';
+import Stats from '../components/sections/home-v2/Stats.astro';
+import Statement from '../components/sections/home-v2/Statement.astro';
+import ProjectV2 from '../components/sections/home-v2/ProjectV2.astro';
+import Construction from '../components/sections/home-v2/Construction.astro';
+import TestimonialV2 from '../components/sections/home-v2/TestimonialV2.astro';
+import BlogV2 from '../components/sections/home-v2/BlogV2.astro';
+import { pageIds } from '../config/pages';
+---
+
+<BaseLayout
+  pageId={pageIds.homeV2}
+  title="Home V2"
+  description="An alternative home page for Bilda with a video hero, services, stats, featured projects, testimonials and the latest blog posts."
+>
+  <HeroV2 />
+  <Marquee />
+  <Commitment />
+  <ServicesV2 />
+  <Stats />
+  <Statement />
+  <ProjectV2 />
+  <Construction />
+  <TestimonialV2 />
+  <BlogV2 />
+</BaseLayout>

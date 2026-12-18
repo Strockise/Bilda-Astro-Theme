@@ -1,0 +1,37 @@
+---
+interface Props {
+  author: string;
+  published: string;
+  readTime: string;
+  /** Rendered rich text */
+  html: string;
+}
+
+const { author, published, readTime, html } = Astro.props;
+---
+
+<section class="section-blog-conent">
+  <div class="section-gap gap-small">
+    <div class="container-small">
+      <div class="content-wrapper">
+        <div data-w-id="4f016c01-5afe-f78d-c0cc-3230b957cce4" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="content-header">
+          <div class="header-item">
+            <div class="text-size-regular">Author:</div>
+            <div class="text-size-large">{author}</div>
+          </div>
+          <div class="header-item">
+            <div class="text-size-regular">Published</div>
+            <div class="text-size-large">{published}</div>
+          </div>
+          <div class="header-item">
+            <div class="text-size-regular">Reading Time</div>
+            <div class="text-size-large">{readTime}</div>
+          </div>
+        </div>
+        <div class="content-main">
+          <div data-w-id="ace38b08-82fa-9b5f-b860-4fe63e29f783" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="blog-post-content w-richtext" set:html={html} />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

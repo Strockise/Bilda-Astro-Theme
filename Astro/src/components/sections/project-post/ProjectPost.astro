@@ -1,0 +1,28 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  /** Header background (the project's thumbnail image) */
+  background?: string;
+}
+
+const { title, description, background } = Astro.props;
+---
+
+<section style={background ? `background-image:url("${background}")` : undefined} class="section-project-post">
+  <div class="container-base is-relative">
+    <div class="project-post-wrapper">
+      <div class="project-post-list-wrapper w-dyn-list">
+        <div role="list" class="project-post-list w-dyn-items">
+          <div role="listitem" class="project-post-item w-dyn-item">
+            <div class="project-heading">
+              <h1 class="heading-h1 text-color-white">{title}</h1>
+              <p data-w-id="1facf3b7-f88a-811f-bb70-0a6cd04f58b6" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="text-size-regular text-color-white opacity-70">{description}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="overlay-block"></div>
+</section>

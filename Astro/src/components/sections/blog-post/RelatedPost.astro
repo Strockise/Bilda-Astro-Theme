@@ -1,0 +1,51 @@
+---
+import { getBlogs } from '../../../lib/content';
+
+interface Props {
+  /** Slug of the post being viewed (excluded) */
+  current: string;
+}
+
+const related = (await getBlogs()).filter((b) => b.id !== Astro.props.current).slice(0, 2);
+---
+
+<section class="section-related-post">
+  <div class="section-gap gap-tiny">
+    <div class="padding-global">
+      <div class="container-base">
+        <div class="related-post-wrapper">
+          <div class="related-header">
+            <div data-w-id="a6d8624a-4892-543e-f880-3e9271ee7a42" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="section-tag">
+              <div data-wf--section-tag--variant="base" class="tag-block">
+                <div class="text-size-small">All Blogs</div>
+              </div>
+            </div>
+            <h2 data-w-id="5476e428-09d5-9a2f-e108-b8dc30467229" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="heading-h2">Related Posts</h2>
+          </div>
+          <div class="related-post">
+            <div class="related-post-collection-wrapper w-dyn-list">
+              <div role="list" class="related-post-collection-list w-dyn-items">
+                {related.map((b) => (
+                <div role="listitem" class="related-post-collection-item w-dyn-item">
+                  <a aria-label="Blog Card" data-w-id="0743a36b-0b79-91c7-3cf0-77dcdc5ade83" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" href={`/blog/${b.id}`} class="blog-card w-inline-block">
+                    <div class="blog-post-image-wrapper"><img src={b.data.image?.src} srcset={b.data.image?.srcset} sizes="100vw" loading="lazy" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" data-w-id="0743a36b-0b79-91c7-3cf0-77dcdc5ade84" alt="Blog Post Image" class="blog-post-image"></div>
+                    <div class="blog-card-content">
+                      <div class="text-size-regular">{b.data.readTime}</div>
+                      <h2 class="heading-h3 related-title">{b.data.title}</h2>
+                    </div>
+                  </a>
+                </div>
+                ))}
+              </div>
+              {related.length === 0 && (
+                <div class="w-dyn-empty">
+                <div>No items found.</div>
+              </div>
+                )}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

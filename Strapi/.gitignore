@@ -1,0 +1,36 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs / temp
+*.log
+.tmp
+.cache
+coverage
+
+# Dependencies & builds
+node_modules
+dist
+build
+.strapi
+exports
+*.tsbuildinfo
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Uploaded media (demo images live in data/uploads and are re-created by `npm run seed`)
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Strapi
+.strapi-updater.json
+.strapi-cloud.json

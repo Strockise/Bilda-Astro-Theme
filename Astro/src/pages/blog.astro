@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/sections/blog/Hero.astro';
+import { pageIds } from '../config/pages';
+---
+
+<BaseLayout
+  pageId={pageIds.blog}
+  title="Blog"
+  description="Construction guides, planning advice and industry insights from the Bilda team."
+>
+  <Hero />
+</BaseLayout>

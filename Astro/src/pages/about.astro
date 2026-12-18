@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/sections/about/Hero.astro';
+import Focus from '../components/sections/about/Focus.astro';
+import Different from '../components/sections/about/Different.astro';
+import Statement from '../components/sections/about/Statement.astro';
+import OurTeam from '../components/sections/about/OurTeam.astro';
+import OurBlog from '../components/sections/about/OurBlog.astro';
+import { pageIds } from '../config/pages';
+---
+
+<BaseLayout
+  pageId={pageIds.about}
+  title="About"
+  description="Learn about Bilda: our focus, what makes us different, the team behind every build and our latest insights."
+>
+  <Hero />
+  <Focus />
+  <Different />
+  <Statement />
+  <OurTeam />
+  <OurBlog />
+</BaseLayout>

@@ -1,0 +1,46 @@
+---
+import { getBlogs } from '../../../lib/content';
+
+const blogs = (await getBlogs()).slice(0, 2);
+---
+
+<section class="section-blog-v2">
+  <div class="section-gap gap-small">
+    <div class="padding-global">
+      <div class="container-base">
+        <div class="blog-v2-wrapper">
+          <div class="blog-header">
+            <div data-w-id="4e3e3a9a-dd38-8ac4-b555-078e25490e97" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="section-tag">
+              <div data-wf--section-tag--variant="base" class="tag-block">
+                <div class="text-size-small">All Blogs</div>
+              </div>
+            </div>
+            <h2 data-w-id="781f1256-5c35-a2b0-fa63-989fe012e3d6" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="heading-h2">Built Knowledge From Real Job Sites</h2>
+          </div>
+          <div class="blog-content">
+            <div class="blog-collection-list-v2 w-dyn-list">
+              <div role="list" class="blog-collection-list-v2 w-dyn-items">
+                {blogs.map((b) => (
+                <div role="listitem" class="blog-collection-item-v2 w-dyn-item">
+                  <a data-w-id="3e36361e-0880-bc2d-55e9-37867c500ac9" style="opacity:0;filter:blur(0.5rem);-webkit-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 2.5rem, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" href={`/blog/${b.id}`} class="blog-post w-inline-block">
+                    <div class="blog-post-image-block"><img src={b.data.image?.src} srcset={b.data.image?.srcset} sizes="100vw" loading="lazy" style="-webkit-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);filter:blur(3px)" data-w-id="13504510-5626-57cc-2e9b-28cdccea0549" alt="Blog Post Image" class="blog-post-image"></div>
+                    <div class="blog-post-header">
+                      <div class="text-size-regular">{b.data.readTime}</div>
+                      <h3 class="blog-post-title">{b.data.title}</h3>
+                    </div>
+                  </a>
+                </div>
+                ))}
+              </div>
+              {blogs.length === 0 && (
+                <div class="w-dyn-empty">
+                <div>No items found.</div>
+              </div>
+                )}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
